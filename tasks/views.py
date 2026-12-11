@@ -11,3 +11,6 @@ def task(request):
     return HttpResponse(result)
 def about(request):
     return HttpResponse('This is my todo app!')
+
+def home(request):
+    return render(request,'tasks/home.html')
