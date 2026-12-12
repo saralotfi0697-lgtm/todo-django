@@ -13,4 +13,6 @@ def about(request):
     return HttpResponse('This is my todo app!')
 
 def home(request):
-    return render(request,'tasks/home.html')
+    tasks=['خرید نان','استراحت کردن','رفتن به باشگاه']
+    count=len(tasks)
+    return render(request,'tasks/home.html',{'count':count ,'tasks':tasks})
